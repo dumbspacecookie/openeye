@@ -214,7 +214,7 @@ opting into cloud sync? OpenEye doesn't run a hosted backend — you operate the
 
 ### sharing data back to Context (loud opt-in)
 
-OpenEye is built by [Context](https://getcontext.info). To make
+OpenEye is built by [dumbspacecookie](https://github.com/dumbspacecookie). To make
 procedure-verification models better over time, OpenEye can ship
 opted-in trajectory data — completed sessions with their reward signals —
 to Context for training. **This is off by default.** Nothing leaves your
@@ -329,5 +329,7 @@ openeye/
 MIT — built on [pi-mono](https://github.com/badlogic/pi-mono) (MIT) and [hermes-agent](https://github.com/NousResearch/hermes-agent) (MIT).
 
 ---
+
+<img src="https://img.shields.io/badge/-%20-ffc84c" alt="" height="6"><img src="https://img.shields.io/badge/-%20-ba4cff" alt="" height="6"><img src="https://img.shields.io/badge/-%20-4cffd5" alt="" height="6"><img src="https://img.shields.io/badge/-%20-ff754c" alt="" height="6"><img src="https://img.shields.io/badge/-%20-674cff" alt="" height="6"><img src="https://img.shields.io/badge/-%20-4cacff" alt="" height="6"><img src="https://img.shields.io/badge/-%20-ff4c4c" alt="" height="6"><img src="https://img.shields.io/badge/-%20-ff9e4c" alt="" height="6"><img src="https://img.shields.io/badge/-%20-fff14c" alt="" height="6"><img src="https://img.shields.io/badge/-%20-ff9e4c" alt="" height="6"><img src="https://img.shields.io/badge/-%20-4cd5ff" alt="" height="6"><img src="https://img.shields.io/badge/-%20-4cd5ff" alt="" height="6"><img src="https://img.shields.io/badge/-%20-4cff83" alt="" height="6"><img src="https://img.shields.io/badge/-%20-67ff4c" alt="" height="6"><img src="https://img.shields.io/badge/-%20-fff14c" alt="" height="6">
 
 *— dumbspacecookie*
